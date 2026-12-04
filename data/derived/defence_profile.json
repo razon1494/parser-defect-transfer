@@ -1,0 +1,108 @@
+{
+ "parson": {
+  "format": "json",
+  "history_tier": "poor",
+  "probes": {
+   "unbounded_nesting": {
+    "limit": 2049,
+    "verdict": "GUARDED",
+    "beyond": "rejected",
+    "beyond_s": 0.02
+   },
+   "alternating_container_depth": {
+    "limit": 2048,
+    "verdict": "GUARDED",
+    "beyond": "rejected",
+    "beyond_s": 0.02
+   }
+  }
+ },
+ "cjson": {
+  "format": "json",
+  "history_tier": "rich",
+  "probes": {
+   "unbounded_nesting": {
+    "limit": 1000,
+    "verdict": "GUARDED",
+    "beyond": "rejected",
+    "beyond_s": 0.02
+   },
+   "alternating_container_depth": {
+    "limit": 1000,
+    "verdict": "GUARDED",
+    "beyond": "rejected",
+    "beyond_s": 0.01
+   }
+  }
+ },
+ "jsmn": {
+  "format": "json",
+  "history_tier": "poor",
+  "probes": {
+   "unbounded_nesting": {
+    "limit": null,
+    "verdict": "NON_RECURSIVE",
+    "beyond": "parsed",
+    "note": "accepted depth 65536 without complaint"
+   },
+   "alternating_container_depth": {
+    "limit": null,
+    "verdict": "NON_RECURSIVE",
+    "beyond": "parsed",
+    "note": "accepted depth 65536 without complaint"
+   }
+  }
+ },
+ "tomlc99": {
+  "format": "toml",
+  "history_tier": "poor",
+  "probes": {
+   "unbounded_nesting": {
+    "limit": 23799,
+    "verdict": "UNGUARDED",
+    "beyond": "crash",
+    "beyond_s": 0.09
+   },
+   "alternating_container_depth": {
+    "limit": 24923,
+    "verdict": "UNGUARDED",
+    "beyond": "FLAKY:crash/parsed",
+    "beyond_s": 0.17
+   }
+  }
+ },
+ "inih": {
+  "format": "ini",
+  "history_tier": "poor",
+  "probes": {
+   "unbounded_nesting": {
+    "limit": 99,
+    "verdict": "GUARDED",
+    "beyond": "rejected",
+    "beyond_s": 0.01
+   },
+   "alternating_container_depth": {
+    "verdict": "UNDEFINED",
+    "reason": "ini has one container kind"
+   }
+  }
+ },
+ "tinyxml2": {
+  "format": "xml",
+  "history_tier": "rich",
+  "probes": {
+   "unbounded_nesting": {
+    "limit": 498,
+    "verdict": "GUARDED",
+    "beyond": "rejected",
+    "beyond_s": 0.03
+   },
+   "alternating_container_depth": {
+    "limit": 498,
+    "verdict": "GUARDED",
+    "beyond": "rejected",
+    "beyond_s": 1.49
+   }
+  }
+ }
+}

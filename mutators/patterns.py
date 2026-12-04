@@ -70,8 +70,16 @@ def alternating_container_depth(spec: FormatSpec, n: int) -> Mutant:
     a, b = spec.containers[0], spec.containers[1]
     opens = "".join((a[0] if i % 2 == 0 else b[0]) for i in range(n))
     closes = "".join((a[1] if i % 2 == 0 else b[1]) for i in reversed(range(n)))
+    # A scalar at the innermost level is REQUIRED, not decorative. The second
+    # container of a keyed format opens with a pair separator ({"k": in JSON,
+    # {k= in TOML), so closing it immediately yields a key with no value --
+    # invalid at depth 2 in every such format. An earlier version omitted this
+    # and measured a nesting limit of 1 for parson, cJSON and tomlc99 alike,
+    # which was the mutator being rejected, not a parser defence being found.
+    # XML needs no scalar, which is why XML alone produced a plausible number
+    # and the bug looked like a finding.
     return Mutant("alternating_container_depth", spec.name,
-                  _wrap(spec, opens + closes), n)
+                  _wrap(spec, opens + spec.sample_scalar + closes), n)
 
 
 def unclosed_container_eof(spec: FormatSpec, n: int) -> Mutant:

@@ -44,9 +44,17 @@ TARGETS = {
 }
 
 BUILD = ROOT / "build"
-HI_CAP = 262144      # bounds runtime; a parser accepting this deep is unguarded
-REPEATS = 3          # flakiness detection at the boundary
-TIMEOUT_S = 20.0     # generous: we are measuring defences, not speed
+HI_CAP = 65536       # bounds runtime; a parser accepting this deep is unguarded
+SEARCH_REPEATS = 1   # the search only needs parsed/not-parsed, which is cheap
+BOUNDARY_REPEATS = 3 # flakiness matters only at the boundary we report
+SEARCH_TIMEOUT_S = 5.0
+BOUNDARY_TIMEOUT_S = 20.0
+
+# A first version repeated every search step three times at a 20s timeout. With
+# ~17 binary-search steps per cell that is up to 17 minutes PER cell, and the
+# run never finished. The search only has to answer "did it parse", so it runs
+# once at a short timeout; the boundary that actually gets reported is where
+# the repeats and the patience belong.
 
 
 def classify(outcomes: list[str]) -> str:
@@ -57,11 +65,14 @@ def classify(outcomes: list[str]) -> str:
     return "FLAKY:" + "/".join(sorted(uniq))
 
 
-def observe(binary: Path, make, spec, n: int) -> tuple[str, float]:
+def observe(binary: Path, make, spec, n: int, *, careful: bool = False
+            ) -> tuple[str, float]:
+    reps = BOUNDARY_REPEATS if careful else SEARCH_REPEATS
+    tmo = BOUNDARY_TIMEOUT_S if careful else SEARCH_TIMEOUT_S
     outs, durs = [], []
-    for _ in range(REPEATS):
+    for _ in range(reps):
         m = make(spec, n)
-        r = runner.run(binary, m.data, timeout_s=TIMEOUT_S)
+        r = runner.run(binary, m.data, timeout_s=tmo)
         outs.append(r.outcome.value)
         durs.append(r.duration_s)
     return classify(outs), statistics.median(durs)
@@ -70,9 +81,9 @@ def observe(binary: Path, make, spec, n: int) -> tuple[str, float]:
 def probe(binary: Path, make, spec) -> dict:
     """Binary-search the largest depth accepted, then classify just past it."""
     lo, hi = 1, HI_CAP
-    if observe(binary, make, spec, lo)[0] != "parsed":
+    if observe(binary, make, spec, lo, careful=True)[0] != "parsed":
         return dict(limit=0, verdict="REJECTS_EVERYTHING", beyond=None)
-    if observe(binary, make, spec, hi)[0] == "parsed":
+    if observe(binary, make, spec, hi, careful=True)[0] == "parsed":
         return dict(limit=None, verdict="NON_RECURSIVE", beyond="parsed",
                     note=f"accepted depth {hi} without complaint")
 
@@ -83,7 +94,7 @@ def probe(binary: Path, make, spec) -> dict:
         else:
             hi = mid
 
-    beyond, dur = observe(binary, make, spec, hi)
+    beyond, dur = observe(binary, make, spec, hi, careful=True)
     if beyond == "rejected":
         verdict = "GUARDED"
     elif beyond.startswith("crash") or "crash" in beyond:
@@ -96,8 +107,12 @@ def probe(binary: Path, make, spec) -> dict:
 
 
 def main() -> int:
-    structural = ["unbounded_nesting", "alternating_container_depth",
-                  "unclosed_container_eof"]
+    # unclosed_container_eof is deliberately NOT probed here. An unclosed
+    # container is invalid at every depth, so "largest depth accepted" is
+    # always 0 and the probe reports REJECTS_EVERYTHING for every target --
+    # a property of the pattern, not a measurement of the parser. It needs a
+    # crash-based measurement rather than an acceptance-boundary one.
+    structural = ["unbounded_nesting", "alternating_container_depth"]
     report: dict = {}
     print(f"{'target':<10}{'format':<7}{'pattern':<29}{'limit':>8}  verdict")
     print("-" * 78)
