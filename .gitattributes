@@ -1,0 +1,12 @@
+# Authored on Windows, built and run on Linux (WSL). A shell script checked out
+# with CRLF dies with "bad interpreter: ^M", so pin everything the build touches.
+* text=auto eol=lf
+*.sh  text eol=lf
+*.c   text eol=lf
+*.h   text eol=lf
+*.py  text eol=lf
+Makefile text eol=lf
+
+# Reproducers are exact bytes; normalization would corrupt them.
+*.bin binary
+evaluation/reproducers/** binary

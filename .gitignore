@@ -1,0 +1,22 @@
+build/
+*.o
+*.a
+*.so
+targets/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# A venv accidentally created at the repo root scatters these here.
+/bin/
+/include/
+/lib/
+/lib64/
+/pyvenv.cfg
+.env
+.hypothesis/
+# Raw GitHub mining output: large, regenerable, rate-limited to refetch.
+# Derived pattern files under data/derived/ ARE committed.
+data/raw/*.json
+desktop.ini
+Thumbs.db

@@ -1,0 +1,82 @@
+# The study corpus: ten hand-written C parsers across five formats.
+#
+# Selected to span a BUG-HISTORY GRADIENT, which is the independent variable of
+# the whole study. libexpat and cJSON have been reported against for years;
+# tomlc99, inih and jsmn have almost no history at all despite wide deployment.
+# If history-mined guidance only works on the left of this gradient, it helps
+# the software that needs it least -- which is the question this study exists
+# to answer.
+#
+# history_tier is assigned from the probe counts, not by reputation:
+#   rich  >= 150 fix commits    poor <= 50 fix commits    mid otherwise
+
+libraries:
+  - id: cjson
+    repo: DaveGamble/cJSON
+    format: json
+    history_tier: rich
+    crash_issues: 135
+    fix_commits: 237
+
+  - id: jansson
+    repo: akheron/jansson
+    format: json
+    history_tier: rich
+    crash_issues: 39
+    fix_commits: 258
+
+  - id: json-c
+    repo: json-c/json-c
+    format: json
+    history_tier: rich
+    crash_issues: 63
+    fix_commits: 382
+
+  - id: parson
+    repo: kgabis/parson
+    format: json
+    history_tier: poor
+    crash_issues: 21
+    fix_commits: 39
+
+  - id: jsmn
+    repo: zserge/jsmn
+    format: json
+    history_tier: poor
+    crash_issues: 8
+    fix_commits: 39
+
+  - id: tomlc99
+    repo: cktan/tomlc99
+    format: toml
+    history_tier: poor
+    crash_issues: 8
+    fix_commits: 27
+
+  - id: inih
+    repo: benhoyt/inih
+    format: ini
+    history_tier: poor
+    crash_issues: 8
+    fix_commits: 37
+
+  - id: libyaml
+    repo: yaml/libyaml
+    format: yaml
+    history_tier: mid
+    crash_issues: 21
+    fix_commits: 45
+
+  - id: tinyxml2
+    repo: leethomason/tinyxml2
+    format: xml
+    history_tier: rich
+    crash_issues: 75
+    fix_commits: 233
+
+  - id: libexpat
+    repo: libexpat/libexpat
+    format: xml
+    history_tier: rich
+    crash_issues: 40
+    fix_commits: 919
