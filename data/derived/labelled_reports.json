@@ -1,0 +1,1847 @@
+[
+ {
+  "library": "cjson",
+  "number": 1150,
+  "title": "32-bit size_t wrap in print_string_ptr writes past the print buffer",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1150",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 1122,
+  "title": "[BUG] cJSON_PrintBuffered(item, 0, ...) with custom hooks: ensure() reads 1 byte from a zero-sized buffer (memcpy(..., p->offset + 1))",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1122",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 1093,
+  "title": "Stack-overflow via deep JSON array nesting under ASan+-O0, below CJSON_NESTING_LIMIT",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1093",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 1073,
+  "title": "Remediate cJSON vulnerabilities CVE-2026-67215 and CVE-2026-67216",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1073",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 1050,
+  "title": "[Security] JSON Pointer ~1 decoding error vulnerability inside decode_pointer_inplace",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1050",
+  "patterns": [
+   "malformed_escape"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 1049,
+  "title": "Bug: Missing NULL check for cJSON_malloc in FindPointerFromObjectTo leads to crash under OOM / allocation failure",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1049",
+  "patterns": [
+   "unbounded_nesting",
+   "alternating_container_depth",
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 1035,
+  "title": "NULL Pointer Dereference in cJSON_GetErrorPtr When cJSON_Parse Receives NULL Input",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1035",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 1010,
+  "title": "cJSONUtils_ApplyPatches* dereferences NULL object on root-level add/replace",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1010",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 1007,
+  "title": "Code Review found 2 critical bugs",
+  "url": "https://github.com/DaveGamble/cJSON/issues/1007",
+  "patterns": [
+   "unbounded_nesting",
+   "huge_sibling_count",
+   "invalid_utf8_continuation",
+   "numeric_literal_edge",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 999,
+  "title": "Undefined-Behavior (Float-Cast-Overflow) in cJSON_CreateNumber via NaN values",
+  "url": "https://github.com/DaveGamble/cJSON/issues/999",
+  "patterns": [
+   "alternating_container_depth"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 996,
+  "title": "[Security] Logic Tampering via NULL byte (\\^@) Injection in cJSON_Utils Key Names",
+  "url": "https://github.com/DaveGamble/cJSON/issues/996",
+  "patterns": [
+   "unclosed_container_eof",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 995,
+  "title": "[Security] Stack Overflow via Uncontrolled Recursion in cJSONUtils_MergePatch",
+  "url": "https://github.com/DaveGamble/cJSON/issues/995",
+  "patterns": [
+   "unbounded_nesting",
+   "alternating_container_depth"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 992,
+  "title": "A minor OOM issue in harness fuzzing/cjson_read_fuzzer.c",
+  "url": "https://github.com/DaveGamble/cJSON/issues/992",
+  "patterns": [
+   "huge_sibling_count",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 985,
+  "title": "SEGV has occurred in function cJSONUtils_ApplyPatchesCaseSensitive at cJSON_Utils.c",
+  "url": "https://github.com/DaveGamble/cJSON/issues/985",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 977,
+  "title": "[cJSON_Utils] decode_pointer_inplace off-by-one causes incorrect decoding of \"~1\" (JSON Pointer)",
+  "url": "https://github.com/DaveGamble/cJSON/issues/977",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 954,
+  "title": "Array Circular Reference Stack Overflow in cJSON: A Systematic Design Issue",
+  "url": "https://github.com/DaveGamble/cJSON/issues/954",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 943,
+  "title": "resource leak found by cppcheck",
+  "url": "https://github.com/DaveGamble/cJSON/issues/943",
+  "patterns": [
+   "huge_sibling_count",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 929,
+  "title": "Stack overflow when calling API `cJSON_PrintBuffered`",
+  "url": "https://github.com/DaveGamble/cJSON/issues/929",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 923,
+  "title": "Heap-buffer-overflow on print_string_ptr",
+  "url": "https://github.com/DaveGamble/cJSON/issues/923",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 880,
+  "title": "Stack overflow for circular reference",
+  "url": "https://github.com/DaveGamble/cJSON/issues/880",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 874,
+  "title": "Exception when printing JSON string in ESP-IDF project with cJSON library",
+  "url": "https://github.com/DaveGamble/cJSON/issues/874",
+  "patterns": [
+   "malformed_escape",
+   "invalid_utf8_continuation",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 821,
+  "title": "Strange behavior observed in cJSON_ReplaceItemInArray",
+  "url": "https://github.com/DaveGamble/cJSON/issues/821",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 783,
+  "title": "Use \\uxxxx(s) to print non-BMP characters",
+  "url": "https://github.com/DaveGamble/cJSON/issues/783",
+  "patterns": [
+   "malformed_escape",
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 780,
+  "title": "\" prevent buffer overflow when last input character is a backslash\" is useless",
+  "url": "https://github.com/DaveGamble/cJSON/issues/780",
+  "patterns": [
+   "malformed_escape"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 743,
+  "title": "bug for cJSON_DetachItemViaPointer function",
+  "url": "https://github.com/DaveGamble/cJSON/issues/743",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 635,
+  "title": "Invalid `\\uXXXX` not detected",
+  "url": "https://github.com/DaveGamble/cJSON/issues/635",
+  "patterns": [
+   "malformed_escape",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 627,
+  "title": "Not an Issue",
+  "url": "https://github.com/DaveGamble/cJSON/issues/627",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 593,
+  "title": "how to find total size of a deeply nested cJSON structure.",
+  "url": "https://github.com/DaveGamble/cJSON/issues/593",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 553,
+  "title": "An idea about an higher level selector interface",
+  "url": "https://github.com/DaveGamble/cJSON/issues/553",
+  "patterns": [
+   "numeric_literal_edge",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 529,
+  "title": "case_insensitive_strcmp function out of bound memory access",
+  "url": "https://github.com/DaveGamble/cJSON/issues/529",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 528,
+  "title": "cJSON under TrustInSoft CI",
+  "url": "https://github.com/DaveGamble/cJSON/issues/528",
+  "patterns": [
+   "huge_sibling_count",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 512,
+  "title": "Discussion on compile flag enabled by default (`ENABLE_LOCALES`)",
+  "url": "https://github.com/DaveGamble/cJSON/issues/512",
+  "patterns": [
+   "unbounded_nesting",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 479,
+  "title": "Data parsing",
+  "url": "https://github.com/DaveGamble/cJSON/issues/479",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 342,
+  "title": "Using version 1.7 stack overflow",
+  "url": "https://github.com/DaveGamble/cJSON/issues/342",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 291,
+  "title": "cJSON_ArrayForEach nesting problem",
+  "url": "https://github.com/DaveGamble/cJSON/issues/291",
+  "patterns": [
+   "alternating_container_depth",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 274,
+  "title": "What am I overlooking in my usage of cJSON ?",
+  "url": "https://github.com/DaveGamble/cJSON/issues/274",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 232,
+  "title": "Can't parse japanese text",
+  "url": "https://github.com/DaveGamble/cJSON/issues/232",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 188,
+  "title": "How to efficiently iterate over arrays",
+  "url": "https://github.com/DaveGamble/cJSON/issues/188",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 128,
+  "title": "Where did I mess up? (segfault)",
+  "url": "https://github.com/DaveGamble/cJSON/issues/128",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 56,
+  "title": "Coding best practices",
+  "url": "https://github.com/DaveGamble/cJSON/issues/56",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "cjson",
+  "number": 24,
+  "title": "Make source code readable",
+  "url": "https://github.com/DaveGamble/cJSON/issues/24",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "inih",
+  "number": 223,
+  "title": "inih: out-of-bounds read in the long-line discard path of ini_parse_stream (abyss[strlen-1] underread)",
+  "url": "https://github.com/benhoyt/inih/issues/223",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "inih",
+  "number": 220,
+  "title": "NUL byte hides a section header and misattributes subsequent keys",
+  "url": "https://github.com/benhoyt/inih/issues/220",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "inih",
+  "number": 187,
+  "title": "[PATCH] Drop const from the \"const char* value\" argument in the ini handler prototype",
+  "url": "https://github.com/benhoyt/inih/issues/187",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "inih",
+  "number": 104,
+  "title": "/home/mohit.joshi/pstress_ps/src/third_party/inih++/lib/ini.c:77:5: error: \u2018__builtin_strncpy\u2019 output may be truncated copying 49 bytes from a string of length 199 [-Werror=stringop-truncation]    77 |   strncpy(dest, src, size);",
+  "url": "https://github.com/benhoyt/inih/issues/104",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "inih",
+  "number": 49,
+  "title": "compatible with gcc 3.2.3",
+  "url": "https://github.com/benhoyt/inih/issues/49",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "inih",
+  "number": 25,
+  "title": "utf-8 string is not handled",
+  "url": "https://github.com/benhoyt/inih/issues/25",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 689,
+  "title": "func name conflict crash",
+  "url": "https://github.com/akheron/jansson/issues/689",
+  "patterns": [
+   "type_redefinition"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 675,
+  "title": "conversion from string to JSON is not multithread-safe",
+  "url": "https://github.com/akheron/jansson/issues/675",
+  "patterns": [
+   "invalid_utf8_continuation",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 654,
+  "title": "Error OOM",
+  "url": "https://github.com/akheron/jansson/issues/654",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 630,
+  "title": "compiler warning in call to strncpy",
+  "url": "https://github.com/akheron/jansson/issues/630",
+  "patterns": [
+   "unclosed_container_eof",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 616,
+  "title": "Cannot build shared library using MSYS64",
+  "url": "https://github.com/akheron/jansson/issues/616",
+  "patterns": [
+   "unclosed_container_eof",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 604,
+  "title": "json_dumpb issue",
+  "url": "https://github.com/akheron/jansson/issues/604",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 574,
+  "title": "2.13.1: test suite is failing",
+  "url": "https://github.com/akheron/jansson/issues/574",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 549,
+  "title": "find the json_t object size in bytes",
+  "url": "https://github.com/akheron/jansson/issues/549",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 512,
+  "title": "please build with clang memory-sanitize (it reports errors in jansson!)",
+  "url": "https://github.com/akheron/jansson/issues/512",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 492,
+  "title": "String operation warnings on GCC 8.1 (#420 revisited)",
+  "url": "https://github.com/akheron/jansson/issues/492",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 420,
+  "title": "String operation warnings on GCC 8.1",
+  "url": "https://github.com/akheron/jansson/issues/420",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 362,
+  "title": "arguably-inappropriate assert during low memory conditions",
+  "url": "https://github.com/akheron/jansson/issues/362",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 319,
+  "title": "mac OS X sierra 10.12.1 ld: library not found for -ljansson",
+  "url": "https://github.com/akheron/jansson/issues/319",
+  "patterns": [
+   "unclosed_container_eof",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 282,
+  "title": "Stack exhaustion parsing a JSON file",
+  "url": "https://github.com/akheron/jansson/issues/282",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 250,
+  "title": "Integer overflow when importing a uint32_t cast as json_int_t",
+  "url": "https://github.com/akheron/jansson/issues/250",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 202,
+  "title": "Real number overflow on jansson generated value.",
+  "url": "https://github.com/akheron/jansson/issues/202",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 170,
+  "title": "jansson memory leak",
+  "url": "https://github.com/akheron/jansson/issues/170",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 129,
+  "title": "integer overflow in memory.c",
+  "url": "https://github.com/akheron/jansson/issues/129",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 103,
+  "title": "having issues configuring on mac os x",
+  "url": "https://github.com/akheron/jansson/issues/103",
+  "patterns": [
+   "unclosed_container_eof",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 83,
+  "title": "Why this unknown behaviour of jansson?",
+  "url": "https://github.com/akheron/jansson/issues/83",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jansson",
+  "number": 27,
+  "title": "Parser fails with \"real number overflow\" on mingw 4.4.0",
+  "url": "https://github.com/akheron/jansson/issues/27",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 233,
+  "title": "Not enough information to easily parse the input",
+  "url": "https://github.com/zserge/jsmn/issues/233",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 191,
+  "title": "Undefined behaviour / program freeze while accessing first token",
+  "url": "https://github.com/zserge/jsmn/issues/191",
+  "patterns": [
+   "unterminated_string",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 183,
+  "title": "Partial stream parsing and O(n) memory requirement",
+  "url": "https://github.com/zserge/jsmn/issues/183",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 181,
+  "title": "jsmn_parse in loop results: Object expected Error",
+  "url": "https://github.com/zserge/jsmn/issues/181",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 159,
+  "title": "Roadmap",
+  "url": "https://github.com/zserge/jsmn/issues/159",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 147,
+  "title": "Running on Embedded Systems",
+  "url": "https://github.com/zserge/jsmn/issues/147",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 111,
+  "title": "Benchmark against rapidjson",
+  "url": "https://github.com/zserge/jsmn/issues/111",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 44,
+  "title": "type int problematic for size, start and end indicators",
+  "url": "https://github.com/zserge/jsmn/issues/44",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "jsmn",
+  "number": 31,
+  "title": "Array-bounds overflow with bad data",
+  "url": "https://github.com/zserge/jsmn/issues/31",
+  "patterns": [
+   "malformed_escape"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 1024,
+  "title": "Stack overflow serializing API-built deeply nested arrays (not parser reachable)",
+  "url": "https://github.com/json-c/json-c/issues/1024",
+  "patterns": [
+   "unbounded_nesting",
+   "alternating_container_depth"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 997,
+  "title": "json_c_set_serialization_double_format: dangling global pointer left on strdup OOM (use-after-free / double-free)",
+  "url": "https://github.com/json-c/json-c/issues/997",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 995,
+  "title": "json_pointer_set() refcount corruption -> heap use-after-free",
+  "url": "https://github.com/json-c/json-c/issues/995",
+  "patterns": [
+   "malformed_escape",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 984,
+  "title": "`json_tokener_reset()` does not clear a pending high surrogate, so the next document's first `\\u` escape is decoded wrongly",
+  "url": "https://github.com/json-c/json-c/issues/984",
+  "patterns": [
+   "malformed_escape",
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 929,
+  "title": "REVISED CVE ID - CVE-2026-63726 Coordinated Vulnerability Disclosure - json-c 0.18.99",
+  "url": "https://github.com/json-c/json-c/issues/929",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 923,
+  "title": "json-c seems to be stack recursive, which can cause stack overflows",
+  "url": "https://github.com/json-c/json-c/issues/923",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 916,
+  "title": "OOM via large array index in json_pointer_set",
+  "url": "https://github.com/json-c/json-c/issues/916",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 914,
+  "title": "Memory usage regression due to newlocale() on macOS",
+  "url": "https://github.com/json-c/json-c/issues/914",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 880,
+  "title": "Undefined behavior when coercing NaN value to int",
+  "url": "https://github.com/json-c/json-c/issues/880",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 855,
+  "title": "json_tokener_parse is not multithread-safe on some platforms",
+  "url": "https://github.com/json-c/json-c/issues/855",
+  "patterns": [
+   "invalid_utf8_continuation",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 836,
+  "title": "Null pointer dereference in tokener_parse_ex_fuzzer.cc",
+  "url": "https://github.com/json-c/json-c/issues/836",
+  "patterns": [
+   "empty_container_edge"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 780,
+  "title": "Memory Leak when setting empty strings when c_string.pdata is used",
+  "url": "https://github.com/json-c/json-c/issues/780",
+  "patterns": [
+   "empty_container_edge"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 753,
+  "title": "CTest failed in MSVC build",
+  "url": "https://github.com/json-c/json-c/issues/753",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 695,
+  "title": "/tmp/json-c/random_seed.c:327:6: error",
+  "url": "https://github.com/json-c/json-c/issues/695",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 691,
+  "title": "failed tests",
+  "url": "https://github.com/json-c/json-c/issues/691",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 668,
+  "title": "Memory usage regression due to newlocal() on older FreeBSD releases",
+  "url": "https://github.com/json-c/json-c/issues/668",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 666,
+  "title": "test1 json_object_new_array_ext test is failing",
+  "url": "https://github.com/json-c/json-c/issues/666",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 654,
+  "title": "A stack-buffer-overflow in json_parse.c:89:44",
+  "url": "https://github.com/json-c/json-c/issues/654",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 407,
+  "title": "json_tokener_parse is crash ",
+  "url": "https://github.com/json-c/json-c/issues/407",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 379,
+  "title": "error: this statement may fall through [-Werror=implicit-fallthrough=]",
+  "url": "https://github.com/json-c/json-c/issues/379",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 306,
+  "title": "./configure: line 12748 -error=deprecated-declarations",
+  "url": "https://github.com/json-c/json-c/issues/306",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 286,
+  "title": "json_tokener_parse_ex() returns json_tokener_continue on zero-length string",
+  "url": "https://github.com/json-c/json-c/issues/286",
+  "patterns": [
+   "empty_container_edge"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 275,
+  "title": "Out-of-bounds read in json_tokener_parse_ex",
+  "url": "https://github.com/json-c/json-c/issues/275",
+  "patterns": [
+   "malformed_escape"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 173,
+  "title": "json_parse_int64 doesn't work correctly at illumos",
+  "url": "https://github.com/json-c/json-c/issues/173",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 166,
+  "title": "Need a way to specify nesting depth when opening JSON file",
+  "url": "https://github.com/json-c/json-c/issues/166",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 139,
+  "title": "json_object_from_file cannot accept max_depth",
+  "url": "https://github.com/json-c/json-c/issues/139",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 108,
+  "title": "Decoding of string with null-byte.",
+  "url": "https://github.com/json-c/json-c/issues/108",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "json-c",
+  "number": 48,
+  "title": "\"./configure ; make distclean\" deletes ./configure",
+  "url": "https://github.com/json-c/json-c/issues/48",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 1423,
+  "title": "Understand memory consumption and limit guarantees of libexpat",
+  "url": "https://github.com/libexpat/libexpat/issues/1423",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 1419,
+  "title": "Processor state confusion related to CDATA handling",
+  "url": "https://github.com/libexpat/libexpat/issues/1419",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 1341,
+  "title": "Proposal: internal hot-path speedups (1-byte text scan, name memos, NS SipHash memo)",
+  "url": "https://github.com/libexpat/libexpat/issues/1341",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 1297,
+  "title": "[Regression in 2.8.2] `XML_ERROR_NO_MEMORY` for 2 GB+ XML content on 64bit Windows and also 32bit platforms",
+  "url": "https://github.com/libexpat/libexpat/issues/1297",
+  "patterns": [
+   "unclosed_container_eof",
+   "huge_sibling_count",
+   "numeric_literal_edge",
+   "duplicate_key"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 1287,
+  "title": "Fails to build with vs2026 and system code page 936",
+  "url": "https://github.com/libexpat/libexpat/issues/1287",
+  "patterns": [
+   "malformed_escape"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 1229,
+  "title": "xmlparse.c: prefixLen / i null-scan loops use int counter (variant of recent storeRawNames cleanup)",
+  "url": "https://github.com/libexpat/libexpat/issues/1229",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 1063,
+  "title": "Out-of-memory error with huge external DTDs",
+  "url": "https://github.com/libexpat/libexpat/issues/1063",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 1018,
+  "title": "[CVE-2025-59375] OSS-Fuzz/ClusterFuzz finding 439133977",
+  "url": "https://github.com/libexpat/libexpat/issues/1018",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 980,
+  "title": "2.7.0 breaks Perl XML-Parser module",
+  "url": "https://github.com/libexpat/libexpat/issues/980",
+  "patterns": [
+   "empty_container_edge"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 968,
+  "title": "Expat Does Not Report errors for Potential DTD  `redefinition`and`already defined`",
+  "url": "https://github.com/libexpat/libexpat/issues/968",
+  "patterns": [
+   "type_redefinition"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 893,
+  "title": "[CVE-2024-8176] Long linear chains of enties crash Expat with stack overflow due to use of unlimited recursion",
+  "url": "https://github.com/libexpat/libexpat/issues/893",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 889,
+  "title": "CVE-2024-45492",
+  "url": "https://github.com/libexpat/libexpat/issues/889",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 888,
+  "title": "CVE-2024-45491",
+  "url": "https://github.com/libexpat/libexpat/issues/888",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 839,
+  "title": "OSS-Fuzz/ClusterFuzz finding 66812",
+  "url": "https://github.com/libexpat/libexpat/issues/839",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 812,
+  "title": "Expat can be made to close an open entity that is not at the top of the stack of open entities",
+  "url": "https://github.com/libexpat/libexpat/issues/812",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 662,
+  "title": "[2.4.9] Expat no longer cross-compiles as \".a\" for use in static ffmpeg build",
+  "url": "https://github.com/libexpat/libexpat/issues/662",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 612,
+  "title": "unfinished m_declAttributeType allocation in ->m_tempPool can corrupt following allocation",
+  "url": "https://github.com/libexpat/libexpat/issues/612",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 569,
+  "title": "Solaris and error: 'NAN' was not declared in this scope",
+  "url": "https://github.com/libexpat/libexpat/issues/569",
+  "patterns": [
+   "unclosed_container_eof",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 547,
+  "title": "[<2.4.3] Vulnerability scanner is finding 3 high priority vulnerabilities in xmlparse.c?",
+  "url": "https://github.com/libexpat/libexpat/issues/547",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 532,
+  "title": "[CVE-2021-46143] Crafted XML file can cause integer overflow on m_groupSize in function doProlog",
+  "url": "https://github.com/libexpat/libexpat/issues/532",
+  "patterns": [
+   "numeric_literal_edge",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 531,
+  "title": "[CVE-2021-45960] A large number of prefixed XML attributes on a single tag can crash libexpat (troublesome left shifts by >=29 bits in function storeAtts)",
+  "url": "https://github.com/libexpat/libexpat/issues/531",
+  "patterns": [
+   "huge_sibling_count",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 418,
+  "title": "Build fails on Windows with Visual Studio 2019 and non-English language pack",
+  "url": "https://github.com/libexpat/libexpat/issues/418",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 409,
+  "title": "cmake .. -G \"Visual Studio 16 2019\" && msbuild /m expat.sln - failed",
+  "url": "https://github.com/libexpat/libexpat/issues/409",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 380,
+  "title": "CMake add_subdirectory + MinGW compilation fails with: expat.h: No such file or directory",
+  "url": "https://github.com/libexpat/libexpat/issues/380",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 371,
+  "title": "How to successfully avoid integer overflow?",
+  "url": "https://github.com/libexpat/libexpat/issues/371",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 199,
+  "title": "[2.2.5] make fails using documentation",
+  "url": "https://github.com/libexpat/libexpat/issues/199",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 194,
+  "title": "dropping a character from a name",
+  "url": "https://github.com/libexpat/libexpat/issues/194",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 171,
+  "title": "Support for XML 1.0r5/1.1 (was: XML Parser does not respect valid XML Start and Name chars from XML specification 1.0r5 and after)",
+  "url": "https://github.com/libexpat/libexpat/issues/171",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 142,
+  "title": "Binding memory leak when duplicate attributes error",
+  "url": "https://github.com/libexpat/libexpat/issues/142",
+  "patterns": [
+   "duplicate_key"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 115,
+  "title": "utf8_toUtf8 cannot properly handle exhausting buffer",
+  "url": "https://github.com/libexpat/libexpat/issues/115",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 46,
+  "title": "Find artificial limits on entity expansion (nesting depth, size, ..)",
+  "url": "https://github.com/libexpat/libexpat/issues/46",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 28,
+  "title": "Out of memory error from \"xmlwf filename\" (but not \"xmlwf < filename\")",
+  "url": "https://github.com/libexpat/libexpat/issues/28",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 25,
+  "title": "Theoretical integer overflow opportunity in poolGrow",
+  "url": "https://github.com/libexpat/libexpat/issues/25",
+  "patterns": [
+   "invalid_utf8_continuation",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "libexpat",
+  "number": 9,
+  "title": "Theoretical issue in unknown_toUtf8()",
+  "url": "https://github.com/libexpat/libexpat/issues/9",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 358,
+  "title": "Nesting limit bypass via indentless sequences: 1997 nested events accepted with default limit 1000",
+  "url": "https://github.com/yaml/libyaml/issues/358",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 337,
+  "title": "[Bug] Null Pointer Dereference in parser.c \u2014 `first=1` path of 4 collection-entry functions",
+  "url": "https://github.com/yaml/libyaml/issues/337",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 310,
+  "title": "Memory leak in api.c",
+  "url": "https://github.com/yaml/libyaml/issues/310",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 309,
+  "title": "Memory Leak in api.c",
+  "url": "https://github.com/yaml/libyaml/issues/309",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 285,
+  "title": "Error when build libyaml 0.2.5 for Centos 7.9",
+  "url": "https://github.com/yaml/libyaml/issues/285",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 284,
+  "title": "Error when build libyaml 0.2.5 for Centos 7.9.",
+  "url": "https://github.com/yaml/libyaml/issues/284",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 251,
+  "title": "Loader cycles on large input",
+  "url": "https://github.com/yaml/libyaml/issues/251",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 226,
+  "title": "stack-overflow in yaml_emitter_anchor_node",
+  "url": "https://github.com/yaml/libyaml/issues/226",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 107,
+  "title": "Stack Overflow (72997432, 73012922)",
+  "url": "https://github.com/yaml/libyaml/issues/107",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "libyaml",
+  "number": 52,
+  "title": "Compilation error on windows 8.1 with MinGW64",
+  "url": "https://github.com/yaml/libyaml/issues/52",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 243,
+  "title": "Security: Uncontrolled recursion DoS in serialize, deep_copy, validate, and equals",
+  "url": "https://github.com/kgabis/parson/issues/243",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 241,
+  "title": "Security: Stack buffer overflow via vsprintf in parson_sprintf (num_buf overflow)",
+  "url": "https://github.com/kgabis/parson/issues/241",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 234,
+  "title": "Integer overflow in json_serialize_to_buffer_r can lead to heap buffer overflow",
+  "url": "https://github.com/kgabis/parson/issues/234",
+  "patterns": [
+   "unbounded_nesting",
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 224,
+  "title": "Proposal: Continuous Coverage-Guided Fuzzing + Differential Parsing Validation",
+  "url": "https://github.com/kgabis/parson/issues/224",
+  "patterns": [
+   "unbounded_nesting",
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 222,
+  "title": "json_value_init_string out of bounds read when string unterminated",
+  "url": "https://github.com/kgabis/parson/issues/222",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 154,
+  "title": "Found a bug!",
+  "url": "https://github.com/kgabis/parson/issues/154",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 132,
+  "title": "Ensure operations on signed integers do not overflow",
+  "url": "https://github.com/kgabis/parson/issues/132",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 108,
+  "title": "errno in parse_number_value()",
+  "url": "https://github.com/kgabis/parson/issues/108",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 72,
+  "title": "Undefined behavoiur sanitizer runtime errors",
+  "url": "https://github.com/kgabis/parson/issues/72",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 43,
+  "title": "Crash",
+  "url": "https://github.com/kgabis/parson/issues/43",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "parson",
+  "number": 24,
+  "title": "Buffer overrun",
+  "url": "https://github.com/kgabis/parson/issues/24",
+  "patterns": [
+   "malformed_escape"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1113,
+  "title": "Quadratic attribute parsing: O(n^2) duplicate check makes small documents slow",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1113",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1087,
+  "title": "New release request",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1087",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1085,
+  "title": "Security Risk: Stack Exhaustion / DoS via Deeply Nested XML despite DepthTracker",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1085",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1083,
+  "title": "Stack Overflow via Unbounded Recursion in XMLNode Destructor",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1083",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1080,
+  "title": "Security Vulnerability Report: Heap Buffer Over-Read via Missing NUL Terminator in xmlBufferAddHead",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1080",
+  "patterns": [
+   "unclosed_container_eof",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1069,
+  "title": "Integer Overflow Vulnerability - `XMLUtil::GetCharacterRef()` function (tinyxml2.cpp`, lines 554-556)",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1069",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1065,
+  "title": "Security: Integer Overflow and Heap Buffer Overflow in DynArray::EnsureCapacity",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1065",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1047,
+  "title": "XMLPrinter::Write: size_t\u2192int truncation causes incorrect buffer growth and OOM",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1047",
+  "patterns": [
+   "unclosed_container_eof",
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1029,
+  "title": "Possible Bug in XMLNode::Value()` does not check for null `_value`, leading to crash",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1029",
+  "patterns": [
+   "empty_container_edge"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 1019,
+  "title": "Possible OOB in XMLUtil::ReadBOM",
+  "url": "https://github.com/leethomason/tinyxml2/issues/1019",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 944,
+  "title": "Converting CString to UTF-8 for saving to TinyXML2",
+  "url": "https://github.com/leethomason/tinyxml2/issues/944",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 895,
+  "title": "No error return for too small buffers in XMLUtil::ToString",
+  "url": "https://github.com/leethomason/tinyxml2/issues/895",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 881,
+  "title": "Testing for null pointers",
+  "url": "https://github.com/leethomason/tinyxml2/issues/881",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 874,
+  "title": "buffer overflow while parsing if buffer is not nul terminated",
+  "url": "https://github.com/leethomason/tinyxml2/issues/874",
+  "patterns": [
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 847,
+  "title": "XML_ELEMENT_DEPTH_EXCEEDED while trying to parse an xml document",
+  "url": "https://github.com/leethomason/tinyxml2/issues/847",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 839,
+  "title": "Unbounded recursion in XMLNode::DeepClone results in stack overflow",
+  "url": "https://github.com/leethomason/tinyxml2/issues/839",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 777,
+  "title": "Parsing fails because of processing instruction",
+  "url": "https://github.com/leethomason/tinyxml2/issues/777",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 767,
+  "title": "Crashing when xml node name has invalid character",
+  "url": "https://github.com/leethomason/tinyxml2/issues/767",
+  "patterns": [
+   "malformed_escape"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 708,
+  "title": "crashed when reading empty string value from a xml file",
+  "url": "https://github.com/leethomason/tinyxml2/issues/708",
+  "patterns": [
+   "empty_container_edge"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 671,
+  "title": "Tinyxml in large size files",
+  "url": "https://github.com/leethomason/tinyxml2/issues/671",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 627,
+  "title": "Parse fail when TiXmlText content is &#x27);",
+  "url": "https://github.com/leethomason/tinyxml2/issues/627",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 615,
+  "title": "Crash: XMLDocument::GetErrorStr1()  or GetErrorStr2()",
+  "url": "https://github.com/leethomason/tinyxml2/issues/615",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 544,
+  "title": "Add an STL map like type xml constructor.",
+  "url": "https://github.com/leethomason/tinyxml2/issues/544",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 524,
+  "title": "chinese string exception",
+  "url": "https://github.com/leethomason/tinyxml2/issues/524",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 486,
+  "title": "xmltest crashes with segfault",
+  "url": "https://github.com/leethomason/tinyxml2/issues/486",
+  "patterns": [
+   "empty_container_edge",
+   "invalid_utf8_continuation",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 442,
+  "title": "I got type `const char *` from `GetText()` ,but its value has been changed soon after.",
+  "url": "https://github.com/leethomason/tinyxml2/issues/442",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 184,
+  "title": "XMLDocument::~XMLDocument asserts after parsing invalid XML",
+  "url": "https://github.com/leethomason/tinyxml2/issues/184",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 164,
+  "title": "Invalid encoding?",
+  "url": "https://github.com/leethomason/tinyxml2/issues/164",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 118,
+  "title": "Segfault in root->NextSiblingElement",
+  "url": "https://github.com/leethomason/tinyxml2/issues/118",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 68,
+  "title": "Something bad while parsing XML file",
+  "url": "https://github.com/leethomason/tinyxml2/issues/68",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 45,
+  "title": "XMLDocument.Parse interface suggestion",
+  "url": "https://github.com/leethomason/tinyxml2/issues/45",
+  "patterns": [
+   "invalid_utf8_continuation"
+  ]
+ },
+ {
+  "library": "tinyxml2",
+  "number": 39,
+  "title": "unclosed quote attribute crash",
+  "url": "https://github.com/leethomason/tinyxml2/issues/39",
+  "patterns": [
+   "unclosed_container_eof",
+   "unterminated_string"
+  ]
+ },
+ {
+  "library": "tomlc99",
+  "number": 103,
+  "title": "Quadratic array parsing: appending n elements costs O(n^2) copies",
+  "url": "https://github.com/cktan/tomlc99/issues/103",
+  "patterns": [
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "tomlc99",
+  "number": 100,
+  "title": "Stack overflow in parse_array on deeply nested arrays",
+  "url": "https://github.com/cktan/tomlc99/issues/100",
+  "patterns": [
+   "unbounded_nesting",
+   "alternating_container_depth"
+  ]
+ },
+ {
+  "library": "tomlc99",
+  "number": 99,
+  "title": "Four more stack-overflow / O(n^2) crashes beyond #97: inline-table, alternating array/inline-table, quoted dotted-key, and many-siblings",
+  "url": "https://github.com/cktan/tomlc99/issues/99",
+  "patterns": [
+   "unbounded_nesting",
+   "huge_sibling_count"
+  ]
+ },
+ {
+  "library": "tomlc99",
+  "number": 97,
+  "title": "Stack Overflow via Uncontrolled Recursion in parse_keyval and parse_array",
+  "url": "https://github.com/cktan/tomlc99/issues/97",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "tomlc99",
+  "number": 95,
+  "title": "Stack overflow DoS via unbounded recursion on deeply nested arrays",
+  "url": "https://github.com/cktan/tomlc99/issues/95",
+  "patterns": [
+   "unbounded_nesting"
+  ]
+ },
+ {
+  "library": "tomlc99",
+  "number": 94,
+  "title": "Stack overflow in parse_array() when encountering an arbitrary amount of opening brackets",
+  "url": "https://github.com/cktan/tomlc99/issues/94",
+  "patterns": [
+   "unbounded_nesting",
+   "embedded_control_bytes"
+  ]
+ },
+ {
+  "library": "tomlc99",
+  "number": 44,
+  "title": "Better support for nostdlib (no Glibc) environments",
+  "url": "https://github.com/cktan/tomlc99/issues/44",
+  "patterns": [
+   "numeric_literal_edge"
+  ]
+ },
+ {
+  "library": "tomlc99",
+  "number": 3,
+  "title": "bad input file causes segfault",
+  "url": "https://github.com/cktan/tomlc99/issues/3",
+  "patterns": [
+   "unclosed_container_eof"
+  ]
+ }
+]

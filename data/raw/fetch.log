@@ -1,0 +1,14 @@
+corpus: 10 libraries
+
+  cjson      fetched   230 reports  (DaveGamble/cJSON)
+  jansson    fetched   102 reports  (akheron/jansson)
+  json-c     fetched   133 reports  (json-c/json-c)
+  parson     fetched    46 reports  (kgabis/parson)
+  jsmn       fetched    28 reports  (zserge/jsmn)
+  tomlc99    fetched    14 reports  (cktan/tomlc99)
+  inih       fetched    21 reports  (benhoyt/inih)
+  libyaml    fetched    32 reports  (yaml/libyaml)
+  tinyxml2   fetched   142 reports  (leethomason/tinyxml2)
+  libexpat   fetched    95 reports  (libexpat/libexpat)
+
+total reports: 843

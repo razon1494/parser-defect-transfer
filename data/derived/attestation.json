@@ -1,0 +1,218 @@
+{
+ "attestation": {
+  "huge_sibling_count": [
+   "cjson",
+   "jansson",
+   "jsmn",
+   "json-c",
+   "libexpat",
+   "libyaml",
+   "tinyxml2",
+   "tomlc99"
+  ],
+  "numeric_literal_edge": [
+   "cjson",
+   "jansson",
+   "jsmn",
+   "json-c",
+   "libexpat",
+   "parson",
+   "tinyxml2",
+   "tomlc99"
+  ],
+  "unbounded_nesting": [
+   "cjson",
+   "inih",
+   "jansson",
+   "jsmn",
+   "json-c",
+   "libexpat",
+   "libyaml",
+   "parson",
+   "tinyxml2",
+   "tomlc99"
+  ],
+  "malformed_escape": [
+   "cjson",
+   "jsmn",
+   "json-c",
+   "libexpat",
+   "parson",
+   "tinyxml2"
+  ],
+  "alternating_container_depth": [
+   "cjson",
+   "json-c",
+   "tomlc99"
+  ],
+  "embedded_control_bytes": [
+   "cjson",
+   "inih",
+   "jansson",
+   "jsmn",
+   "json-c",
+   "libexpat",
+   "parson",
+   "tinyxml2",
+   "tomlc99"
+  ],
+  "invalid_utf8_continuation": [
+   "cjson",
+   "inih",
+   "jansson",
+   "jsmn",
+   "json-c",
+   "libexpat",
+   "libyaml",
+   "parson",
+   "tinyxml2"
+  ],
+  "unclosed_container_eof": [
+   "cjson",
+   "inih",
+   "jansson",
+   "json-c",
+   "libexpat",
+   "libyaml",
+   "parson",
+   "tinyxml2",
+   "tomlc99"
+  ],
+  "type_redefinition": [
+   "jansson",
+   "libexpat"
+  ],
+  "unterminated_string": [
+   "jsmn",
+   "tinyxml2"
+  ],
+  "empty_container_edge": [
+   "json-c",
+   "libexpat",
+   "tinyxml2"
+  ],
+  "duplicate_key": [
+   "libexpat"
+  ]
+ },
+ "counts": {
+  "huge_sibling_count": {
+   "cjson": 8,
+   "jansson": 3,
+   "jsmn": 1,
+   "json-c": 4,
+   "libexpat": 5,
+   "libyaml": 1,
+   "tinyxml2": 3,
+   "tomlc99": 2
+  },
+  "numeric_literal_edge": {
+   "cjson": 8,
+   "jansson": 11,
+   "jsmn": 2,
+   "json-c": 5,
+   "libexpat": 9,
+   "parson": 4,
+   "tinyxml2": 4,
+   "tomlc99": 1
+  },
+  "unbounded_nesting": {
+   "cjson": 15,
+   "inih": 1,
+   "jansson": 1,
+   "jsmn": 2,
+   "json-c": 5,
+   "libexpat": 2,
+   "libyaml": 3,
+   "parson": 3,
+   "tinyxml2": 4,
+   "tomlc99": 5
+  },
+  "malformed_escape": {
+   "cjson": 5,
+   "jsmn": 1,
+   "json-c": 3,
+   "libexpat": 1,
+   "parson": 1,
+   "tinyxml2": 1
+  },
+  "alternating_container_depth": {
+   "cjson": 4,
+   "json-c": 1,
+   "tomlc99": 1
+  },
+  "embedded_control_bytes": {
+   "cjson": 14,
+   "inih": 3,
+   "jansson": 3,
+   "jsmn": 1,
+   "json-c": 3,
+   "libexpat": 3,
+   "parson": 1,
+   "tinyxml2": 3,
+   "tomlc99": 1
+  },
+  "invalid_utf8_continuation": {
+   "cjson": 4,
+   "inih": 1,
+   "jansson": 1,
+   "jsmn": 2,
+   "json-c": 4,
+   "libexpat": 13,
+   "libyaml": 2,
+   "parson": 2,
+   "tinyxml2": 14
+  },
+  "unclosed_container_eof": {
+   "cjson": 1,
+   "inih": 1,
+   "jansson": 6,
+   "json-c": 4,
+   "libexpat": 4,
+   "libyaml": 4,
+   "parson": 2,
+   "tinyxml2": 4,
+   "tomlc99": 1
+  },
+  "type_redefinition": {
+   "jansson": 1,
+   "libexpat": 1
+  },
+  "unterminated_string": {
+   "jsmn": 1,
+   "tinyxml2": 1
+  },
+  "empty_container_edge": {
+   "json-c": 3,
+   "libexpat": 1,
+   "tinyxml2": 3
+  },
+  "duplicate_key": {
+   "libexpat": 2
+  }
+ },
+ "per_library_total": {
+  "cjson": 230,
+  "inih": 21,
+  "jansson": 102,
+  "jsmn": 28,
+  "json-c": 133,
+  "libexpat": 95,
+  "libyaml": 32,
+  "parson": 46,
+  "tinyxml2": 142,
+  "tomlc99": 14
+ },
+ "per_library_labelled": {
+  "cjson": 41,
+  "inih": 6,
+  "jansson": 21,
+  "jsmn": 9,
+  "json-c": 28,
+  "libexpat": 34,
+  "libyaml": 10,
+  "parson": 11,
+  "tinyxml2": 32,
+  "tomlc99": 8
+ }
+}
