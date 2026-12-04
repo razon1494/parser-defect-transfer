@@ -153,6 +153,56 @@ measurement. An unclosed container is invalid at every depth, so the acceptance
 boundary is 0 for every target — a property of the pattern, not of the parser.
 It needs a crash-based measurement instead.
 
+### Leave-one-out: what borrowing costs, and what it buys
+
+For each held-out target, three pattern sets intersected with what its format
+can express: `own` (attested in its own history — what IssueMut pointed at that
+library alone would have), `transferred` (attested in at least one *other*
+library — the leave-one-out set), and `marginal` (what borrowing adds).
+
+| target | reports | own | transferred | marginal | lost | own finds | marginal finds |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| tomlc99 | 14 | 6 | 12 | 6 | **0** | **3** | 0 |
+| inih | 21 | 2 | 5 | 3 | **0** | 0 | 0 |
+| jsmn | 28 | 7 | 11 | 4 | **0** | 0 | 0 |
+| parson | 46 | 6 | 11 | 5 | **0** | 0 | 0 |
+| tinyxml2 | 142 | 8 | 10 | 2 | **0** | 0 | 0 |
+| cJSON | 230 | 8 | 11 | 3 | **0** | 0 | 0 |
+
+**Retention: transfer is free.** Zero patterns were lost to hold-out, summed
+over all six targets. No pattern in this corpus is attested by exactly one
+library, so every target's transferred set is a strict superset of its own. A
+library with no history of its own loses nothing by borrowing.
+
+**Breadth: the poorer the history, the more borrowing adds.**
+Spearman rho(history size, marginal patterns) = **-0.609**, in the predicted
+direction. With n=6 this cannot support a significance claim — it is a
+direction, not a result.
+
+**Yield: the marginal patterns found nothing.** Every crash in the corpus came
+from `own`. tomlc99's three crash-producing patterns — `unbounded_nesting`,
+`alternating_container_depth`, `unclosed_container_eof` — are all attested in
+tomlc99's own fourteen-report history. Borrowing added six further patterns and
+none of them crashed anything.
+
+**So the honest summary is: cheap, broader, and in this corpus unproductive.**
+
+Two readings, and the second is the more interesting one.
+
+The deflationary reading is a power problem, and it is real: five of six
+targets are correctly guarded, so *nothing* can crash them. The marginal-yield
+metric had exactly one vulnerable target to work with. Zero finds out of one
+opportunity is not evidence of anything, and this is the study's sharpest
+limitation.
+
+The substantive reading is about tomlc99 specifically. Its own history already
+attested the defect class that breaks it. The information needed to predict
+this bug was sitting in its own fourteen reports; what was missing was not
+mining but a depth check. If that generalises, history-mined guidance is
+limited less by how much history a project has than by whether anyone acted on
+it — which is a different claim from the one this study set out to test, and
+one it is not yet powered to make.
+
 ## What this does not claim
 
 - **No new bugs are claimed.** The tomlc99 stack overflow reproduced here has
@@ -165,6 +215,10 @@ It needs a crash-based measurement instead.
   mined but not yet fuzzed.
 - The study measures **nesting defences** thoroughly and other patterns
   shallowly.
+- **Only one target in the corpus is vulnerable**, so marginal yield is
+  measured against a single opportunity. Building the four remaining libraries,
+  and probing targets at historical pre-fix commits where bugs are known to
+  have existed, is what would give this metric any power.
 
 ## Reproducing
 

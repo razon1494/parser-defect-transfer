@@ -1,0 +1,250 @@
+{
+ "per_target": {
+  "parson": {
+   "format": "json",
+   "reports": 46,
+   "own": [
+    "embedded_control_bytes",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "numeric_literal_edge",
+    "unbounded_nesting",
+    "unclosed_container_eof"
+   ],
+   "transferred": [
+    "alternating_container_depth",
+    "duplicate_key",
+    "embedded_control_bytes",
+    "empty_container_edge",
+    "huge_sibling_count",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "numeric_literal_edge",
+    "unbounded_nesting",
+    "unclosed_container_eof",
+    "unterminated_string"
+   ],
+   "marginal": [
+    "alternating_container_depth",
+    "duplicate_key",
+    "empty_container_edge",
+    "huge_sibling_count",
+    "unterminated_string"
+   ],
+   "lost_to_holdout": [],
+   "own_result": {
+    "runs": 30,
+    "found": {}
+   },
+   "marginal_result": {
+    "runs": 25,
+    "found": {}
+   }
+  },
+  "cjson": {
+   "format": "json",
+   "reports": 230,
+   "own": [
+    "alternating_container_depth",
+    "embedded_control_bytes",
+    "huge_sibling_count",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "numeric_literal_edge",
+    "unbounded_nesting",
+    "unclosed_container_eof"
+   ],
+   "transferred": [
+    "alternating_container_depth",
+    "duplicate_key",
+    "embedded_control_bytes",
+    "empty_container_edge",
+    "huge_sibling_count",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "numeric_literal_edge",
+    "unbounded_nesting",
+    "unclosed_container_eof",
+    "unterminated_string"
+   ],
+   "marginal": [
+    "duplicate_key",
+    "empty_container_edge",
+    "unterminated_string"
+   ],
+   "lost_to_holdout": [],
+   "own_result": {
+    "runs": 40,
+    "found": {}
+   },
+   "marginal_result": {
+    "runs": 15,
+    "found": {}
+   }
+  },
+  "jsmn": {
+   "format": "json",
+   "reports": 28,
+   "own": [
+    "embedded_control_bytes",
+    "huge_sibling_count",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "numeric_literal_edge",
+    "unbounded_nesting",
+    "unterminated_string"
+   ],
+   "transferred": [
+    "alternating_container_depth",
+    "duplicate_key",
+    "embedded_control_bytes",
+    "empty_container_edge",
+    "huge_sibling_count",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "numeric_literal_edge",
+    "unbounded_nesting",
+    "unclosed_container_eof",
+    "unterminated_string"
+   ],
+   "marginal": [
+    "alternating_container_depth",
+    "duplicate_key",
+    "empty_container_edge",
+    "unclosed_container_eof"
+   ],
+   "lost_to_holdout": [],
+   "own_result": {
+    "runs": 35,
+    "found": {}
+   },
+   "marginal_result": {
+    "runs": 20,
+    "found": {}
+   }
+  },
+  "tomlc99": {
+   "format": "toml",
+   "reports": 14,
+   "own": [
+    "alternating_container_depth",
+    "embedded_control_bytes",
+    "huge_sibling_count",
+    "numeric_literal_edge",
+    "unbounded_nesting",
+    "unclosed_container_eof"
+   ],
+   "transferred": [
+    "alternating_container_depth",
+    "duplicate_key",
+    "embedded_control_bytes",
+    "empty_container_edge",
+    "huge_sibling_count",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "numeric_literal_edge",
+    "type_redefinition",
+    "unbounded_nesting",
+    "unclosed_container_eof",
+    "unterminated_string"
+   ],
+   "marginal": [
+    "duplicate_key",
+    "empty_container_edge",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "type_redefinition",
+    "unterminated_string"
+   ],
+   "lost_to_holdout": [],
+   "own_result": {
+    "runs": 30,
+    "found": {
+     "alternating_container_depth": [
+      "stack-overflow:strnlen|STRNDUP|normalize_key|create_keyarray_in_table|parse_keyval"
+     ],
+     "unbounded_nesting": [
+      "stack-overflow:DlsymAlloc::UseImpl()|__sanitizer::DlSymAllocator<DlsymAlloc>::Use()|malloc|expand|expand_arritem"
+     ],
+     "unclosed_container_eof": [
+      "stack-overflow:__sanitizer::BufferedStackTrace::UnwindImpl(unsigned|__sanitizer::BufferedStackTrace::Unwind(unsigned|malloc|expand|expand_arritem"
+     ]
+    }
+   },
+   "marginal_result": {
+    "runs": 30,
+    "found": {}
+   }
+  },
+  "inih": {
+   "format": "ini",
+   "reports": 21,
+   "own": [
+    "unbounded_nesting",
+    "unclosed_container_eof"
+   ],
+   "transferred": [
+    "duplicate_key",
+    "empty_container_edge",
+    "huge_sibling_count",
+    "unbounded_nesting",
+    "unclosed_container_eof"
+   ],
+   "marginal": [
+    "duplicate_key",
+    "empty_container_edge",
+    "huge_sibling_count"
+   ],
+   "lost_to_holdout": [],
+   "own_result": {
+    "runs": 10,
+    "found": {}
+   },
+   "marginal_result": {
+    "runs": 15,
+    "found": {}
+   }
+  },
+  "tinyxml2": {
+   "format": "xml",
+   "reports": 142,
+   "own": [
+    "embedded_control_bytes",
+    "empty_container_edge",
+    "huge_sibling_count",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "unbounded_nesting",
+    "unclosed_container_eof",
+    "unterminated_string"
+   ],
+   "transferred": [
+    "alternating_container_depth",
+    "duplicate_key",
+    "embedded_control_bytes",
+    "empty_container_edge",
+    "huge_sibling_count",
+    "invalid_utf8_continuation",
+    "malformed_escape",
+    "unbounded_nesting",
+    "unclosed_container_eof",
+    "unterminated_string"
+   ],
+   "marginal": [
+    "alternating_container_depth",
+    "duplicate_key"
+   ],
+   "lost_to_holdout": [],
+   "own_result": {
+    "runs": 40,
+    "found": {}
+   },
+   "marginal_result": {
+    "runs": 10,
+    "found": {}
+   }
+  }
+ },
+ "spearman_history_vs_marginal": -0.6087595874350709,
+ "patterns_lost_to_holdout": 0
+}
