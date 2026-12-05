@@ -170,9 +170,12 @@ library — the leave-one-out set), and `marginal` (what borrowing adds).
 | cJSON | 230 | 8 | 11 | 3 | **0** | 0 | 0 |
 
 **Retention: transfer is free.** Zero patterns were lost to hold-out, summed
-over all six targets. No pattern in this corpus is attested by exactly one
-library, so every target's transferred set is a strict superset of its own. A
-library with no history of its own loses nothing by borrowing.
+over all six targets. None of the six built targets was the sole attester of a
+pattern it relied on, so every target's transferred set is a strict superset of
+its own. (This is not a claim about the ten-library mining corpus as a whole:
+`duplicate_key` is attested there by libexpat alone, and libexpat is not among
+the six built targets. Retention is measured over the six.) A library with no
+history of its own loses nothing by borrowing from the rest of this corpus.
 
 **Breadth: the poorer the history, the more borrowing adds.**
 Spearman rho(history size, marginal patterns) = **-0.609**, in the predicted
